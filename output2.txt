@@ -1,0 +1,28 @@
+KAREZ-26 by MUHAMMAD SHAJEE, CMS ID 617332.
+>> ID 314159
+------Parameters------
+No. of mohallas (N) : 18
+Percent of demand available (PCT) : 45
+Rule inside Policy A (VAR) : 1
+Number of tanker requests (M) : 15
+Tanker capacity in Liters (Q) : 12500
+Rows of the Map (R) : 16
+Columns of the Map (C) : 22
+Smoothing rounds (SM) : 5
+Direction Order (DIR) : 7
+Number of Wells (KW) : 4
+Number of rock cells (KB) : 6
+Number of reservoirs (NR) : 8
+Walk Length (K) : 30
+P0 SIGNATURE = 663833860
+
+>> SIGN
+P0 SIGNATURE = 663833860
+P1 SIGNATURE = 376914424
+P2 SIGNATURE = 732136310
+P3 SIGNATURE = 243227951
+P4 SIGNATURE = 557694474
+P5 SIGNATURE = 829561596
+P6 SIGNATURE = 932998850
+FINAL = 931638508
+>> QUIT

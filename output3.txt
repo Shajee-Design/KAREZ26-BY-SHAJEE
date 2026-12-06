@@ -1,0 +1,52 @@
+KAREZ-26 by MUHAMMAD SHAJEE, CMS ID 617332.
+>> PEOPLE
+ERROR: give ID first
+>> ID 617332
+------Parameters------
+No. of mohallas (N) : 14
+Percent of demand available (PCT) : 69
+Rule inside Policy A (VAR) : 0
+Number of tanker requests (M) : 14
+Tanker capacity in Liters (Q) : 12500
+Rows of the Map (R) : 14
+Columns of the Map (C) : 16
+Smoothing rounds (SM) : 7
+Direction Order (DIR) : 4
+Number of Wells (KW) : 4
+Number of rock cells (KB) : 4
+Number of reservoirs (NR) : 8
+Walk Length (K) : 21
+P0 SIGNATURE = 610301388
+
+>> HELLO
+ERROR: unknown command
+>> FIND
+ERROR: missing value
+>> ID abc
+ERROR: bad number
+>> ID 1000000
+ERROR: ID must be from 0 to 999999
+>> TESTMAP 5 5
+Flow Map:
+> o < < < 
+> ^ < < v 
+> ^ < v v 
+v v v v v 
+> o < > o 
+Basin Map:
+C C C C C 
+C C C C A 
+C C C A A 
+B B B A A 
+B B B A A 
+Basin A: sink (4,4), h=344, NATURAL, cells=7, water=0
+Basin B: sink (4,1), h=349, NATURAL, cells=6, water=0
+Basin C: sink (0,1), h=360, NATURAL, cells=12, water=0
+Calls: with memory = 47, without memory = 67
+>> TESTPIPES 4 3
+TESTPIPES (4,3): det=1 (calls=10), brute=1 (groups=1)
+>> TESTPIPES 4 6
+TESTPIPES (4,6): det=16 (calls=10), brute=16 (groups=20)
+>> TESTPIPES 5 10
+TESTPIPES (5,10): det=125 (calls=41), brute=125 (groups=210)
+>> QUIT
